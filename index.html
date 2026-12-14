@@ -9,151 +9,150 @@
 </head>
 
 <body>
-    <section class="form">
-        <form>
-            <div class="formgroup">
-                <fieldset>
-                    <legend>Enter your Information:</legend>
+    <section id="form-page" class="form">
+        <form onsubmit="location.hash='table-page'; return false;">
+            <fieldset>
+                <legend>Enter your Information:</legend>
 
-                    <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" required><br>
+                <label for=" name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
 
-                    <label for="email">Email</label><br>
-                    <input type="email" id="email" name="email"><br>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email"><br>
 
-                    <label for="phone">Phone No.</label><br>
-                    <input type="tel" id="phone" name="phone" pattern="9[78][0-9]{8}" maxlength="10"
-                        title="Enter a valid number" required><br>
+            <label for="phone">Phone No.</label><br>
+            <input type="tel" id="phone" name="phone" pattern="9[78][0-9]{8}" maxlength="10"
+                title="Enter a valid number" required><br>
 
-                    <label for="gender">Gender</label>
-                    <input type="radio" id="male" name="Gender" value="male">
-                    <label for="male">Male</label>
-                    <input type="radio" id="female" name="Gender" value="female">
-                    <label for="female">Female</label>
-                    <input type="radio" id="others" name="Gender" value="others">
-                    <label for="others">Others</label><br>
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="Gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="others" name="Gender" value="others">
+            <label for="others">Others</label><br>
 
-                    <label for="image">Upload a profile image:</label>
-                    <input type="file" id="image" name="image" accept="image/*" required>
-                    <button type="submit">Upload</button><br>
+            <label for="image">Upload a profile image:</label>
+            <input type="file" id="image" name="image" accept="image/*" required>
 
-                    <input type="submit" value="Submit">
-                </fieldset>
-            </div>
+            <input type="submit" value="Submit">
+            </fieldset>
         </form>
     </section>
+    <div id="table-page" class="table">
+        <section class="table1">
+            <table>
+                <caption>Details</caption>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone No.</th>
+                    <th>Profile Image</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-    <section class="table1">
-        <table>
-            <caption>Details</caption>
-            <tr>
-                <th>S.N.</th>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Phone No.</th>
-                <th>Profile Image</th>
-            </tr>
-            <tr>
-                <td>1</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
 
-            </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            <tr>
-                <td>4</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+            </table>
 
-            </tr>
-        </table>
-
-    </section>
+        </section>
 
 
 
-    <section class="table2">
-        <table>
-            <caption>Details</caption>
-            <tr>
-                <th>S.N.</th>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Phone No.</th>
-                <th>Profile Image</th>
-            </tr>
-            <tr>
-                <td>1</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+        <section class="table2">
+            <table>
+                <caption>Details</caption>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone No.</th>
+                    <th>Profile Image</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
+                </tr>
 
-            <tr>
-                <td>4</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                <tr>
+                    <td>4</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>Shreya Maharjan</td>
-                <td>shreya@gmail.com</td>
-                <td>9861860211</td>
-                <td><img src="photo.jpg" alt="photo"></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Shreya Maharjan</td>
+                    <td>shreya@gmail.com</td>
+                    <td>9861860211</td>
+                    <td><img src="photo.jpg" alt="photo"></td>
 
-            </tr>
-        </table>
+                </tr>
+            </table>
+            <a href="#form-page">← Back to Form</a>
 
-    </section>
+        </section>
+    </div>
 </body>
 
 </html>

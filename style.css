@@ -1,3 +1,23 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.form {
+    display: block;
+}
+
+.table {
+    display: block;
+}
+
+.table:target {
+    display: block;
+}
+
+body:has(.table:target) .form {
+    display: none;
+}
+
 body {
     font-family: system-ui, -apple-system, sans-serif;
     font-size: 0.9rem;
@@ -10,20 +30,16 @@ body {
 
 .form {
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
     max-width: 480px;
     margin: 5rem auto;
     background: #ffffff;
     border-radius: 8px;
     display: grid;
 
-}
-
-.formgroup {
-    display: grid;
-    gap: 0.4rem;
 
 }
+
 
 fieldset {
     position: relative;
@@ -49,10 +65,11 @@ input {
 
 input[type=text],
 input[type=email],
-input[type=tel] {
-    width: 50%;
-    padding: 10px;
-    margin: 7px 0;
+input[type=tel],
+input[type=file] {
+    width: 70%;
+    padding: 0.6rem;
+    margin: 0.7rem;
     box-sizing: border-box;
     border: 1px solid #cbd5e1;
     border-radius: 6px;
@@ -63,23 +80,24 @@ input[type=tel] {
 input[type=text]:focus,
 input[type=email]:focus,
 input[type=tel]:focus {
-    border: 3px solid #555;
+    outline: none;
+    background-color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
 
 
 input[type=radio] {
-
-    width: 1.1rem;
-    height: 1.1rem;
     accent-color: #3b82f6;
-    /* Colors native controls without custom HTML */
+    padding: 0.6rem;
+    margin: 0.7rem;
     cursor: pointer;
-
 
 }
 
 input[type=submit] {
     background-color: #7b68e6;
+    width: 100%;
     border: none;
     color: white;
     text-decoration: none;
@@ -96,12 +114,6 @@ button[type="submit"]:hover {
     background-color: #071023;
 }
 
-input:focus {
-    outline: none;
-    background-color: #ffffff;
-    border-color: #3b82f6;
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
-}
 
 input:user-invalid {
     border: 2px solid red;
@@ -110,6 +122,8 @@ input:user-invalid {
 input:user-valid {
     border: 2px solid green;
 }
+
+
 
 
 
@@ -145,6 +159,3 @@ img {
     object-fit: cover;
     border-radius: 50%;
 }
-
-
-
