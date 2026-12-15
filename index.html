@@ -9,12 +9,13 @@
 </head>
 
 <body>
+    <h1 class="head">Student Registration</h1>
     <section id="form-page" class="form">
         <form onsubmit="location.hash='table-page'; return false;">
-            <fieldset>
-                <legend>Enter your Information:</legend>
 
-                <label for=" name">Name:</label><br>
+            <legend>Enter your Information:</legend>
+
+            <label for=" name">Name:</label><br>
             <input type="text" id="name" name="name" required><br>
 
             <label for="email">Email</label><br>
@@ -36,15 +37,14 @@
             <input type="file" id="image" name="image" accept="image/*" required>
 
             <input type="submit" value="Submit">
-            </fieldset>
         </form>
     </section>
     <div id="table-page" class="table">
         <section class="table1">
             <table>
-                <caption>Details</caption>
+                <caption>Student Details</caption>
                 <tr>
-                    <th>S.N.</th>
+                    <th>Roll No.</th>
                     <th>Name</th>
                     <th>Email</th>
                     <th>Phone No.</th>
@@ -92,66 +92,83 @@
 
                 </tr>
             </table>
-
+            <p class="text">The following table shows the
+            <ul class="list">
+                <li>Roll No.</li>
+                <li>Name</li>
+                <li>Email</li>
+                <li>Phone No.</li>
+                <li>Profile</li>
+            </ul>of the students
+            who have borrowed book from the library.
+            </p>
         </section>
-
+        <br><br><br>
 
 
         <section class="table2">
             <table>
-                <caption>Details</caption>
+                <p class="text">The following table shows the
+                <ol class="list">
+                    <li>Roll No.</li>
+                    <li>Name</li>
+                    <li>Books</li>
+                    <li>Class</li>
+                    <li>Borrowed Date</li>
+                </ol>of the students
+                who have borrowed book from the library.</p>
+
+                <caption>Book Details</caption>
                 <tr>
-                    <th>S.N.</th>
+                    <th>Roll No.</th>
                     <th>Name</th>
-                    <th>Email</th>
-                    <th>Phone No.</th>
-                    <th>Profile Image</th>
+                    <th>Books</th>
+                    <th>Class</th>
+                    <th>Borrowed Date</th>
+
                 </tr>
                 <tr>
                     <td>1</td>
                     <td>Shreya Maharjan</td>
-                    <td>shreya@gmail.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>English</td>
+                    <td>7</td>
+                    <td>2026-11-3</td>
 
                 </tr>
                 <tr>
                     <td>2</td>
                     <td>Shreya Maharjan</td>
-                    <td>shreya@gmail.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
-
+                    <td>Nepali</td>
+                    <td>10</td>
+                    <td>2026-12-1</td>
                 </tr>
                 <tr>
                     <td>3</td>
                     <td>Shreya Maharjan</td>
-                    <td>shreya@gmail.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
-
+                    <td>Maths</td>
+                    <td>10</td>
+                    <td>2026-12-12</td>
                 </tr>
 
                 <tr>
                     <td>4</td>
                     <td>Shreya Maharjan</td>
-                    <td>shreya@gmail.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
-
+                    <td>Science</td>
+                    <td>9</td>
+                    <td>2026-10-7</td>
                 </tr>
                 <tr>
                     <td>5</td>
                     <td>Shreya Maharjan</td>
-                    <td>shreya@gmail.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
-
+                    <td>G.K.</td>
+                    <td>6</td>
+                    <td>2026-10-16</td>
                 </tr>
             </table>
-            <a href="#form-page">← Back to Form</a>
 
         </section>
+        <a href="#form-page">← Back to Form</a>
+
     </div>
 </body>
 

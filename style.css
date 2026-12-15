@@ -2,6 +2,12 @@ html {
     scroll-behavior: smooth;
 }
 
+.head {
+    text-align: center;
+    font-family: inherit;
+
+}
+
 .form {
     display: block;
 }
@@ -21,19 +27,23 @@ body:has(.table:target) .form {
 body {
     font-family: system-ui, -apple-system, sans-serif;
     font-size: 0.9rem;
+    background-color: #ffffff;
 
 }
 
 .form * {
     box-sizing: border-box;
+    background-color: #628fcf;
+    border-radius: 15px;
+    margin: 0.8rem;
+    padding: 0.4rem 0.3rem;
 }
 
 .form {
     flex-wrap: wrap;
     justify-content: center;
     max-width: 480px;
-    margin: 5rem auto;
-    background: #ffffff;
+    margin: 2rem auto;
     border-radius: 8px;
     display: grid;
 
@@ -41,13 +51,9 @@ body {
 }
 
 
-fieldset {
-    position: relative;
-
-}
-
 legend {
     text-align: center;
+    font-size: medium;
 }
 
 label {
@@ -71,7 +77,7 @@ input[type=file] {
     padding: 0.6rem;
     margin: 0.7rem;
     box-sizing: border-box;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #232830;
     border-radius: 6px;
     transition: border-color 0.2s, box-shadow 0.2s;
 
@@ -96,7 +102,7 @@ input[type=radio] {
 }
 
 input[type=submit] {
-    background-color: #7b68e6;
+    background-color: #000000;
     width: 100%;
     border: none;
     color: white;
@@ -106,7 +112,7 @@ input[type=submit] {
     padding: 0.75rem 1.5rem;
     font: inherit;
     font-weight: 600;
-    border-radius: 6px;
+    border-radius: 50px;
     transition: background-color 0.2s;
 }
 
@@ -127,30 +133,35 @@ input:user-valid {
 
 
 
+.table1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+
 .table1 table {
+    width: 80%;
     border-collapse: collapse;
-    width: 100%;
-    overflow-x: auto;
     border-radius: 8px;
+    overflow: hidden;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-
 }
 
-.table1 thead th {
-    background-color: #f9fafb;
-    font-weight: 600;
-    color: #374151;
-}
 
-.table1 tr,
+.table1 table tr,
 td {
     padding: 8px;
     text-align: left;
-    border-bottom: 1px solid #DDD;
+    border-bottom: 1px solid #000000;
 }
 
 .table1 tr:hover {
-    background-color: #f76868;
+    background-color: #ffbebe;
+}
+
+.table1 th:hover {
+    background-color: #cd8282;
 }
 
 img {
@@ -158,4 +169,52 @@ img {
     height: 100px;
     object-fit: cover;
     border-radius: 50%;
+}
+
+.table1 p {
+    width: 20%;
+    margin: 0;
+    line-height: 2;
+}
+.table1 list 
+{
+    display: block;
+}
+
+
+.table2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.table2 table {
+    width: 80%;
+    border-collapse: collapse;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.table2 thead th {
+    background-color: #f9fafb;
+    font-weight: 600;
+    color: #374151;
+}
+
+.table2 tr,
+td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #DDD;
+}
+
+.table2 tr:hover {
+    background-color: #000000;
+}
+
+
+.table2 p {
+    width: 20%;
+    margin: 0;
+    line-height: 1.6;
 }
