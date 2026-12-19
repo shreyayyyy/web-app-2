@@ -10,19 +10,20 @@
 
 <body>
     <h1 class="topic">Student Registration</h1>
+    <p class="subtitle">School Library Management System</p>
     <section id="form-page" class="form">
         <form onsubmit="location.hash='table-page'; return false;">
 
             <legend>Enter your Information:</legend>
 
-            <label for=" name">Name:</label><br>
-            <input type="text" id="name" name="name" required><br>
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required><br>
 
             <label for="email">Email</label><br>
-            <input type="email" id="email" name="email"><br>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com"><br>
 
             <label for="phone">Phone No.</label><br>
-            <input type="tel" id="phone" name="phone" pattern="9[78][0-9]{8}" maxlength="10"
+            <input type="tel" id="phone" name="phone" placeholder="98XXXXXXXX" pattern="9[78][0-9]{8}" maxlength="10"
                 title="Enter a valid number" required><br>
 
             <label for="gender">Gender</label>
@@ -36,11 +37,20 @@
             <label for="image">Upload a profile image:</label>
             <input type="file" id="image" name="image" accept="image/*" required>
 
-            <input type="submit" value="Submit">
+            <input type="submit" value="Submit Registration">
         </form>
     </section>
     <div id="table-page" class="table">
+<hr>
+        <h3>Registered Students</h3>
+
+        <p>The following table presents the personal and
+            contact information of students who have borrowed
+            books from the school library.</p>
+        <hr>
+
         <section class="table1">
+
             <table>
                 <caption class="topic">Student Details</caption>
                 <tr>
@@ -54,24 +64,24 @@
                     <td>1</td>
                     <td>Anisha Karki</td>
                     <td>anisha.karki@example.com</td>
-                    <td>9845678901</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>9841111111</td>
+                    <td><img src="photo/1.jpg" alt="photo"></td>
 
                 </tr>
                 <tr>
                     <td>2</td>
                     <td>Pratik Adhikari</td>
                     <td>pratik.adhikari@example.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>9841222222</td>
+                    <td><img src="photo/2.jpg" alt="photo"></td>
 
                 </tr>
                 <tr>
                     <td>3</td>
                     <td>Kritika Rai</td>
                     <td>kritika.rai@example.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>9841333333</td>
+                    <td><img src="photo/3.jpg" alt="photo"></td>
 
                 </tr>
 
@@ -79,16 +89,16 @@
                     <td>4</td>
                     <td>Aastha Gurung</td>
                     <td>aastha.gurung@example.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>9841444444</td>
+                    <td><img src="photo/4.jpg" alt="photo"></td>
 
                 </tr>
                 <tr>
                     <td>5</td>
                     <td>Nischal Shrestha</td>
                     <td>nischal.shrestha@example.com</td>
-                    <td>9861860211</td>
-                    <td><img src="photo.jpg" alt="photo"></td>
+                    <td>9841555555</td>
+                    <td><img src="photo/5.jpg" alt="photo"></td>
 
                 </tr>
             </table>
@@ -111,23 +121,27 @@
             </div>
         </section>
         <br><br><br>
+        <br><br>
+        <h2>Library Records</h2>
 
-
+        <p>Manage, organize and explore student and book
+            borrowing information in one place.</p>
+        <hr>
         <section class="table2">
             <table>
-                            <div class="description2">
-<h3>About the table</h3>
-                <p class="text">The following table shows the</p>
-                <ol class="list">
-                    <li>Roll No.</li>
-                    <li>Name</li>
-                    <li>Books</li>
-                    <li>Class</li>
-                    <li>Borrowed Date</li>
-                </ol>
-                <p>of the students
-                who have borrowed book from the library.</p>
-</div>
+                <div class="description2">
+                    <h3>About the table</h3>
+                    <p class="text">The following table shows the</p>
+                    <ol class="list">
+                        <li>Roll No.</li>
+                        <li>Name</li>
+                        <li>Books</li>
+                        <li>Class</li>
+                        <li>Borrowed Date</li>
+                    </ol>
+                    <p>of the students
+                        who have borrowed book from the library.</p>
+                </div>
                 <caption class="topic">Book Details</caption>
                 <tr>
                     <th>Roll No.</th>
@@ -169,7 +183,7 @@
                 </tr>
                 <tr>
                     <td>5</td>
-                    <td>Shreya Maharjan</td>
+                    <td>Nischal Shrestha</td>
                     <td>To Kill a Mockingbird</td>
                     <td>12</td>
                     <td>2026-10-16</td>
@@ -178,9 +192,13 @@
 
         </section>
         <button>
-            <a href="#form-page" >← Back to Form</a>
-</button>
+            <a href="#form-page">← Back to Form</a>
+        </button>
     </div>
+    <footer>
+        <p>Student Library Management System | 2026</p>
+        <p>Designed by Shreya Maharjan</p>
+    </footer>
 </body>
 
 </html>

@@ -8,7 +8,7 @@ html {
 }
 
 .table {
-    display: block;
+    display: none;
 }
 
 .table:target {
@@ -19,13 +19,16 @@ body:has(.table:target) .form {
     display: none;
 }
 
+
 body {
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.9rem;
-    background-color: #9995d055;
-
-
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    margin: 0;
+    padding: 25px;
+    font-size: 15px;
 }
+
 
 
 .topic {
@@ -35,6 +38,13 @@ body {
     margin: 0.5rem;
     font-weight: 600;
 
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 25px;
 }
 
 .table caption {
@@ -53,12 +63,12 @@ body {
     margin: 2rem auto;
     border-radius: 15px;
     display: grid;
-    background-color: #f2f2fb;
+    background-color: white;
 
     box-shadow:
         0 4px 6px 1px rgba(0, 0, 0, 0.05),
         0 20px 35px 5px rgba(0, 0, 0, 0.12);
-}
+} 
 
 .form:hover {
     transform: translateY(-4px);
@@ -89,7 +99,7 @@ input[type=text],
 input[type=email],
 input[type=tel],
 input[type=file] {
-    width: 70%;
+    width: 90%;
     padding: 0.6rem;
     margin: 0.7rem;
     box-sizing: border-box;
@@ -129,21 +139,16 @@ input[type=submit] {
     font: inherit;
     font-weight: 600;
     border-radius: 50px;
-    transition: background-color 0.2s;
+}
+input[type=submit]:hover {
+    background-color: #243653;
 }
 
-
-input[type=text],
-input[type=email],
-input[type=tel],
-input[type=file] :user-invalid {
+input:user-invalid {
     border: 2px solid red;
 }
 
-input[type=text],
-input[type=email],
-input[type=tel],
-input[type=file] :user-valid {
+input:user-valid {
     border: 2px solid green;
 }
 
@@ -161,49 +166,52 @@ input[type=file] :user-valid {
 
 
 .table1 table {
-    width: 60%;
+    width: 65%;
     border-collapse: collapse;
     border-radius: 8px;
     overflow: hidden;
+    background-color: white;
     box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 
-.table1 table tr,
-td {
+.table1 tr,
+td, th{
+
     padding: 8px;
     text-align: left;
     border-bottom: 1.5px solid #000000;
 }
 
 .table1 tr:hover {
-    background-color: #323f5577;
+    background-color: #e2e8f0;
 }
 
 .table1 th {
-    background-color: #323f5577;
-    padding: 14px 12px;
+    background-color: #3b4a6e;
+    color: white;
 
 }
 
-img {
-    width: 80px;
-    height: 80px;
-    object-fit: cover;
+.table1 img {
+    width: 55px;
+    height: 55px;
     border-radius: 50%;
+    object-fit: cover;
 }
 
 
 .description1 {
-    margin-top: 3rem;
+    margin-top: 30px;
     width: 35%;
-    background-color: #bdceec;
+    background-color: #e2e8f0;
     padding: 20px;
     border-radius: 10px;
     line-height: 1.7;
     box-sizing: border-box;
-    box-shadow: 2px 2px 5px #2a325faf;
 
+    border-left: 2px solid #3b4a6e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
 .description1 p:first-child {
@@ -227,30 +235,29 @@ img {
     display: flex;
     align-items: flex-start;
     gap: 2rem;
-    margin: 30px 0;
+    margin: 5px 0;
 }
 
 .table2 table {
-    width: 75%;
+    width: 65%;
     border-collapse: collapse;
-    border-radius: 8px;
+    border-radius: 10px;
     overflow: hidden;
+    background-color: white;
     box-shadow: 2px 3px 9px rgb(28, 47, 85);
 }
 
 .table2 th {
-    background-color: #768aab;
+    background-color: #243653;
     color: white;
     padding: 14px 12px;
     text-align: left;
     font-size: 18px;
-    letter-spacing: 0.4px;
 }
 
 .table2 td {
     padding: 12px;
-    border-bottom: 1px solid #e5e7eb;
-    color: #444;
+    border-bottom: 1px solid #cbd5e1;
     font-size: 17px;
     vertical-align: middle;
 }
@@ -266,16 +273,17 @@ td {
 
 
 .table2 tr:nth-child(even) {
-    background-color: #f7f8fa;
+    background-color: #e2e8f0;
 }
 
 .table2 tr:hover {
-    background-color: #acb4c1b5;
+    background-color: #cbd5e1;
 }
 
 
 .description2 {
     width: 35%;
+    margin-top: 2rem;
     padding: 10px;
     color: #444;
     line-height: 1.9;
@@ -331,4 +339,12 @@ td {
 .table a {
     color: white;
     text-decoration: none;
+}
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 40px;
+    padding: 15px;
+    border-top: 1px solid #cbd5e1;
 }
